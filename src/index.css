@@ -1,0 +1,24 @@
+@import "tailwindcss";
+/* @plugin "daisyui"; */
+
+/* @plugin "daisyui" {
+  themes: "light" --default;
+} */
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+
+  --color-primary: #632EE3;
+  --color-secondary: teal;
+}
+
+/* Custom gradient primary button */
+.btn-primary {
+  @apply text-white border-0;
+  background-image: linear-gradient(to right, #632EE3, #9F62F2);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
